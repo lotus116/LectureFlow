@@ -2,18 +2,16 @@
   <img src="docs/assets/hero-notebook.png" alt="LectureFlow · 听懂课堂，留下文字。把每一堂课，留在本地。" width="100%">
 </p>
 
-<p align="center"><strong>为英语课堂准备的 macOS 与 Windows 本地助手</strong><br>上课看双语字幕，听不懂时留个书签，下课回到那句话听原音。录音、识别和翻译都在自己的电脑上完成。</p>
+<p align="center"><strong>为英语课堂准备的 Mac 本地助手</strong><br>上课看双语字幕，听不懂时留个书签，下课回到那句话听原音。录音、识别和翻译都在你的 Mac 上完成。</p>
 
 <p align="center">
   <a href="https://github.com/lotus116/LectureFlow/releases/latest"><strong>下载 Mac 版</strong></a>
-  &nbsp; · &nbsp; <a href="https://github.com/lotus116/LectureFlow/releases/tag/v0.6.5"><strong>下载 Windows 版</strong></a>
   &nbsp; · &nbsp; <a href="docs/USER_GUIDE.md"><strong>使用指南</strong></a>
-  &nbsp; · &nbsp; <a href="docs/RELEASE-0.6.5.md">Windows 0.6.5 更新说明</a>
   &nbsp; · &nbsp; <a href="docs/RELEASE-0.6.7.md">Mac 0.6.7 更新说明</a>
   &nbsp; · &nbsp; <a href="https://github.com/lotus116/LectureFlow/issues">反馈问题</a>
 </p>
 
-<p align="center"><sub>Apple Silicon · macOS 26+ ／ Windows 11 x64 · 安装无需 Python 或 Xcode</sub></p>
+<p align="center"><sub>Apple Silicon · macOS 26 或以上 · 安装无需 Python 或 Xcode</sub></p>
 
 ## 30 秒认识 LectureFlow
 
@@ -55,17 +53,21 @@ https://github.com/user-attachments/assets/bce2ea8e-fe6d-42c6-8753-bb23f85fd44c
 
 ## 安装
 
-| 平台 | 正式版安装方式 |
-|---|---|
-| Apple Silicon · macOS 26+ | 解压 ZIP，将 `LectureFlow.app` 拖入“应用程序”。首次使用字幕需联网准备约 1.86 GB 默认模型。应用使用本地签名，尚待 Apple 公证。 |
-| Windows 11 x64 | 将 ZIP 完整解压到新目录，运行其中的 `LectureFlow.exe`。默认识别和翻译模型随包提供。 |
+下载 [Mac 版 0.6.7](https://github.com/lotus116/LectureFlow/releases/tag/v0.6.7)，解压 ZIP，将 `LectureFlow.app` 拖入“应用程序”。首次使用字幕需联网准备约 1.86 GB 默认模型。应用使用本地签名，尚未经过 Apple 公证。
 
-更新前请结束采集，等保存完成后退出旧版。[Mac 0.6.7 下载](https://github.com/lotus116/LectureFlow/releases/tag/v0.6.7) · [Windows 0.6.5 下载](https://github.com/lotus116/LectureFlow/releases/tag/v0.6.5) · [安装说明](docs/USER_GUIDE.md#安装)
+升级前请结束录音，等保存完成后退出旧版。[安装说明](docs/USER_GUIDE.md#安装)
 
 <details>
-<summary><strong>从源码启动</strong></summary>
+<summary>早期 Windows 测试版</summary>
 
-Windows 源码构建见[开发指南](docs/DEVELOPMENT.md)。Mac 开发环境需要 Xcode。在终端运行：
+目前优先开发和维护 Mac 版。此前用于测试的 [Windows 0.6.5](https://github.com/lotus116/LectureFlow/releases/tag/v0.6.5) 仍可下载，适用于 Windows 11 x64。请将 Windows ZIP 完整解压到新目录，运行其中的 `LectureFlow.exe`。默认识别和翻译模型随包提供。
+
+</details>
+
+<details>
+<summary><strong>在 Mac 上从源码启动</strong></summary>
+
+Mac 开发环境需要 Xcode。在终端运行：
 
 ```sh
 git clone https://github.com/lotus116/LectureFlow.git
