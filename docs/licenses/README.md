@@ -34,8 +34,8 @@ LectureFlow 自有代码采用 **GPL-3.0-only**，全文见根目录 [LICENSE](.
 
 ## 视频 BGM 与视觉素材
 
-历史 README 视频的音轨来源为休憩うさぎ（[@QK_rabbit_2 原帖](https://x.com/QK_rabbit_2/status/1968963279730233345)），
-帖文标题为「おてんば恋娘 ～笛のテストに向けて～」。现行 README 已移除视频入口。
+README 视频的音轨来源为休憩うさぎ（[@QK_rabbit_2 原帖](https://x.com/QK_rabbit_2/status/1968963279730233345)），
+帖文标题为「おてんば恋娘 ～笛のテストに向けて～」。视频下方保留原帖署名。
 **署名不是授权**；目前保留“再用许可待核实”的状态，不把这段音乐作为 GPL 素材
 授权他人复用。音乐及琪露诺／东方／fumo 相关图像的权利边界见
 [NOTICE](../../NOTICE.md)，来源核查与未完成事项见[素材审计](AUDIT-2026-11-07.md)。
@@ -72,6 +72,6 @@ LectureFlow 自有代码采用 **GPL-3.0-only**，全文见根目录 [LICENSE](.
 
 ## 0.6.6 Mac 安装包
 
-Mac 版使用项目绘制的发布图标，安装包随附独立构建的 FFmpeg 7.1.5、其对应源码及构建脚本。Windows 原有二进制、模型及历史素材的核查单独保留。
+已发布的 0.6.6 ZIP 使用该次发布的替代图标，安装包随附独立构建的 FFmpeg 7.1.5、其对应源码及构建脚本。Windows 原有二进制、模型及历史素材的核查单独保留。
 
 包内识别运行时实际加载 regex 2026.9.29。它声明继承的代码适用 CNRI Python 1.6 条款，新增部分使用 Apache-2.0。项目保留上游声明，并随附元数据标识 CNRI-Python 对应的 [SPDX 参考文本](CNRI-Python.txt)。维护者决定从 0.6.6 起将上游历史条款问题作为来源记录，移出发布阻塞清单。[上游许可](https://github.com/mrabarnett/mrab-regex/blob/hg/LICENSE.txt) · [上游问题](https://github.com/mrabarnett/mrab-regex/issues/622)

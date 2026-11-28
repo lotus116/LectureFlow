@@ -221,8 +221,7 @@ def package(with_models: bool, archive: bool, test_build: bool = False,
             )
         icons = Path(temporary) / "LectureFlow.iconset"
         icons.mkdir()
-        icon_source = "docs/assets/logo.png" if test_build else "docs/assets/release/logo.png"
-        run(["swift", "scripts/make-app-icon.swift", PROJECT / icon_source, icons])
+        run(["swift", "scripts/make-app-icon.swift", PROJECT / "docs/assets/logo.png", icons])
         codes = [
             ("icp4", "16x16"),
             ("ic11", "16x16@2x"),
