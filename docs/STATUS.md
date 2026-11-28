@@ -2,12 +2,12 @@
 
 ## 当前正式版
 
-| 平台 | 发布标签与提交 | 安装包 | 字节数 | SHA-256 |
-|---|---|---|---:|---|
-| Apple Silicon Mac，macOS 26+ | [0.6.6](https://github.com/lotus116/LectureFlow/releases/tag/v0.6.6) · `18cf36b` | `LectureFlow-0.6.6-macOS-arm64.zip` | 162,140,836 | `f80875812e092353cd6606bf791243aa8b2ca9c0743b96195226e537071a5f8b` |
-| Windows 11 x64 | [0.6.5](https://github.com/lotus116/LectureFlow/releases/tag/v0.6.5) · `ec57500` | `LectureFlow-0.6.5-Windows-x64.zip` | 2,089,268,192 | `6c39e8952ab2a32660fc2971fc8bbe15a1d0e8ff80de078e9c1ec00519057510` |
+| 平台 | 正式版本 | 安装包与校验 |
+|---|---|---|
+| Apple Silicon Mac，macOS 26+ | [0.6.7 · 图标修正](RELEASE-0.6.7.md) | [Mac ZIP 与 SHA256SUMS](https://github.com/lotus116/LectureFlow/releases/tag/v0.6.7) |
+| Windows 11 x64 | [0.6.5 · Windows 移植](RELEASE-0.6.5.md) | [Windows ZIP 与 SHA256SUMS](https://github.com/lotus116/LectureFlow/releases/tag/v0.6.5) |
 
-Mac 是主线，Windows 移植独立维护。两个正式安装包均已从发布页下载并核对 SHA256SUMS。0.6.5 当时还提供 Mac 版，附件与使用差异见[双平台发布记录](RELEASE-0.6.5.md)。
+Mac 是主线，Windows 移植独立维护。Mac 0.6.7 恢复原图标，沿用 0.6.6 的录音、转写与存储功能。[0.6.6 原始 Mac ZIP](https://github.com/lotus116/LectureFlow/releases/tag/v0.6.6) 对应提交 `18cf36b`，大小 162,140,836 字节，SHA-256 为 `f80875812e092353cd6606bf791243aa8b2ca9c0743b96195226e537071a5f8b`。Windows 0.6.5 的发布提交为 `ec57500`，ZIP 的 SHA-256 为 `6c39e8952ab2a32660fc2971fc8bbe15a1d0e8ff80de078e9c1ec00519057510`。
 
 ### Mac 0.6.6 的验收范围
 
